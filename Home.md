@@ -4,10 +4,11 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-[nom étud 1] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 2] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 3] | [pseudo] | [Lien US] | [Lien US] 
-[nom étud 4] | [pseudo] | [Lien US] | [Lien US] 
+[Fontaine Simon] | [Simon-fontaine] | [Lien US] | [Lien US] 
+[Patureau Bastien] | [bpatureau] | [Lien US] | [Lien US] 
+[Ladriere Guillaume] | [Guignome54] | [Lien US] | [Lien US] 
+[Leveque Quentin] | [Quentiinlvq] | [Lien US] | [Lien US] 
+[Truong Timothy] | [Bistouflere] | [Lien US] | [Lien US]
 
 
 ## Description du projet
@@ -16,8 +17,8 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 
 ## Technologies choisies
 
-* Backend : 
-* Frontend : 
+* Backend : Node.js, Express
+* Frontend : React
 * ... 
 
 ## Site du projet
