@@ -7,7 +7,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 [Fontaine Simon] | [Simon-fontaine] | [Lien US] | [Lien US] 
 [Patureau Bastien] | [bpatureau] | [Lien US] | [Lien US] 
 [Ladriere Guillaume] | [Guignome54] | [Lien US] | [Lien US] 
-[Leveque Quentin] | [Quentiinlvq] | [Lien US] | [Lien US] 
+[Lévêque Quentin] | [Quentiinlvq] | [Lien US] | [Lien US] 
 [Truong Timothy] | [Bistouflere] | [Lien US] | [Lien US]
 
 
