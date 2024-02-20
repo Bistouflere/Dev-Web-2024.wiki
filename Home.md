@@ -1,4 +1,4 @@
-# Dev Web - Groupe [XX] - Projet [nom_projet]
+# Dev Web - Groupe [G9] - Projet [agôn.gg]
 
 ## Membres du groupe
 
