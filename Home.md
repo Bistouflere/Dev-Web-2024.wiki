@@ -14,6 +14,12 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 ## Description du projet
 
 [Résumé du projet : Besoin, client, cible.  Version courte, 2-3 lignes, avec 1-3 maquettes principales pour illustrer.]
+Une plateforme d'organisation de tournoi en ligne. Cette plateforme regroupe de nombreux outils permettant de créer et voir son tournoi notamment :
+   - Le choix du jeu
+   - Le choix du format
+   - Des inscriptions (ouvertes ou fermé)
+   - Les résultats du tournoi
+
 
 ## Technologies choisies
 
