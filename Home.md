@@ -19,7 +19,10 @@ Une plateforme d'organisation de tournoi en ligne. Cette plateforme regroupe de 
    - Le choix du format
    - Des inscriptions (ouvertes ou fermé)
    - Les résultats du tournoi
+La plateforme permettera aussi au utilisateurs de créer et personnaliser leurs profils ainsi que créer et s'inscrire dans une ou plusieurs équipes.
+Ces équipes auront une page dédiée ou les autres utilisateurs pourront visualiser les stats inérantes au match qu'elles auront jouer.
 
+Notre client
 
 ## Technologies choisies
 
