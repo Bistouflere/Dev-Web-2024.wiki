@@ -1,4 +1,4 @@
-# Dev Web - Groupe [G9] - Projet [Colosseum]
+# Dev Web - Groupe [G9] - Projet [Mad-Bracket]
 
 ## Membres du groupe
 
