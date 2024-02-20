@@ -1,4 +1,4 @@
-# Dev Web - Groupe [G9] - Projet [agôn.gg]
+# Dev Web - Groupe [G9] - Projet [Colosseum]
 
 ## Membres du groupe
 
