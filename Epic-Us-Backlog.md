@@ -22,7 +22,7 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)
 
 **Créer mon tournoi** :
-   - 
+   - oui
 **Créer mon équipe** :
    - ajouter des joueurs
    - définir les informations de l'équipe (nom, jeu de prédilection, description) 
