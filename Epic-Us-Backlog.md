@@ -19,12 +19,41 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 # 2. EPICs
 
-_Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)_
+_Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)
 
+**Créer mon tournoi** :
+   - 
+**Créer mon équipe** :
+   - ajouter des joueurs
+   - définir les informations de l'équipe (nom, jeu de prédilection, description) 
+**Créer mon compte** : 
+   - définir les informations personnelles (pseudonyme, réseaux, mail, description)
+**Rechercher un tournoi - une équipe - un joueur** :
+   - Les tournois sont affichés sur la page d'acceuil
+      - La page comprend une search bar
+      - La page comprend des filtres
+   - Les recherches sur une équipe se font via l'onglet "équipe"
+      - L'onglet comprend une search bar
+      - L'onglet comprend des filtres
+   - Les recherches sur un joueur se font via l'onglet "joueur"
+      - L'onglet comprend une search bar
+      - L'onglet comprend des filtres
+**Visualiser le profil d'une équipe** : 
+   - Le profil d'une équipe contient les informations de l'équipe (nom, jeu de prédilection, description) 
+   - Le profil contient les résultats des tournois auquel elle a participé (liste, winrate)
+   - Possibilité de "suivre" une équipe
+**Visualiser le profil d'un joueur** : 
+   - Le profil d'un joueur contient les informations du joueur (pseudonyme, réseaux, mail, description)
+   - possibilité de "suivre" un joueur
+**Visualiser les tournois ouverts ou fermés** : 
+   - La page d'un tournoi contient l'arbre en cours du tournoi (nom de l'équipe, nombre de BO gagnés)
+   - La page comprend un boutton d'inscription
 # 3. User Stories
 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
 _Au fur et à mesure de l'avancement di projet, vous complèterez les User Stories. Il est attendu un soin tout particulier pour la description des US personelles. Le nom de l'auteur de l'US est clairement indiqué dans le backlog._
+
+https://github.com/users/Bistouflere/projects/3/views/1
 
 Pour rappel, une US analysée comporte :
 - un **nom correct** (Le titre est sous forme "en tant que …, je souhaite… afin de…")
