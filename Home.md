@@ -22,7 +22,9 @@ Une plateforme d'organisation de tournoi en ligne. Cette plateforme regroupe de 
 La plateforme permettera aussi au utilisateurs de créer et personnaliser leurs profils ainsi que créer et s'inscrire dans une ou plusieurs équipes.
 Ces équipes auront une page dédiée ou les autres utilisateurs pourront visualiser les stats inérantes au match qu'elles auront jouer.
 
-Notre client
+Notre client, Ruben Schmetz, est un joueur régulier de Mario Kart qui participe à des tournois hébdomadaires. Notre client organise aussi de temps en temps des tournois entre amis, notre projet pourrait donc s'avérer assez utile.
+
+Nos clients cible sont des joueurs cherchant à participer régulièrement ou occasionnelement à des tournois sur divers jeux ainsi que des personnes cherchant à organiser leurs propres tournois.
 
 ## Technologies choisies
 
