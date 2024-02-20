@@ -21,9 +21,10 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 
 ## Créer mon tournoi
 - Création via un formulaire
-   - Choix du format (looser bracket, 
+   - Choix du format (looser bracket, BO)
    - Nombre de slots
    - Tournoi ouvert / fermer 
+   - Nom du tournoi
 
 ## Créer mon équipe
 - Ajouter des joueurs
