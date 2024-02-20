@@ -54,6 +54,9 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 ## Visualiser les tournois ouverts ou fermés
 - La page d'un tournoi contient l'arbre en cours du tournoi (nom de l'équipe, nombre de BO gagnés)
 - La page comprend un bouton d'inscription
+
+## Fonctionnalités Admin
+-
 # 3. User Stories
 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
