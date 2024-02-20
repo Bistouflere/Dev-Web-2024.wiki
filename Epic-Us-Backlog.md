@@ -15,14 +15,15 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 
 * Client connecté : [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
 
-* Secrétaire: [Description des spécificités de cet utilisateur, de ses besoins spécifiques et de ses droits d'accès]
-
 # 2. EPICs
 
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)
 
 ## Créer mon tournoi
-- 
+- Création via un formulaire
+   - Choix du format (looser bracket, 
+   - Nombre de slots
+   - Tournoi ouvert / fermer 
 
 ## Créer mon équipe
 - Ajouter des joueurs
@@ -56,7 +57,7 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 - La page comprend un bouton d'inscription
 
 ## Fonctionnalités Admin
--
+- 
 # 3. User Stories
 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
