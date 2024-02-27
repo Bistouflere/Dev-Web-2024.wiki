@@ -64,7 +64,7 @@ Dans l'environnement de la plateforme, les utilisateurs souhaitent pouvoir accé
 - **Barre de recherche** : Une barre de recherche dédiée aux équipes permet aux utilisateurs de rechercher une équipe par son nom ou d'autres critères.
 - **Filtres** : Des filtres sont disponibles pour affiner la recherche d'équipes en fonction de critères tels que le jeu, le niveau de compétition, etc.
 
-<img src="" alt="Description visuelle de la page de recherche d'équipes" width="300">
+<img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212053052572311604/Page_Equipes.png?ex=65f06f5e&is=65ddfa5e&hm=0a628e36ff4864439548762347b61f6a18c951189e6256a3e9b6703601e5666e&" alt="Description visuelle de la page de recherche d'équipes" width="300">
 
 #### Recherche de joueurs :
 
