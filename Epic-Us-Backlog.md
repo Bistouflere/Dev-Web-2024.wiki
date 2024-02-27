@@ -31,11 +31,6 @@ Gérer la possibilité des utilisateurs de créé un tournoi et de le géré. Il
 - Gestion d'un match dans le tournoi (déclaration vainqueur, enregistrement du score final)
 - Gestion du format de tournoi (bracket, pool, ronde suisse)
 
-
-## Créer mon équipe
-- Ajouter des joueurs
-- Définir les informations de l'équipe (nom, jeu de prédilection, description) 
-
 ## Créer mon compte
 - Définir les informations personnelles (pseudonyme, réseaux, mail, description)
 
@@ -49,8 +44,6 @@ Gérer la possibilité des utilisateurs de créé un tournoi et de le géré. Il
 - Les recherches sur un joueur se font via l'onglet "joueur"
   - L'onglet comprend une search bar
   - L'onglet comprend des filtres
-
-Bien sûr, voici les corrections pour le texte que vous avez fourni :
 
 ## Administration et gestion des équipes
 # contexte : 
