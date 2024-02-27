@@ -50,17 +50,17 @@ Gérer la possibilité des utilisateurs de créé un tournoi et de le géré. Il
   - L'onglet comprend une search bar
   - L'onglet comprend des filtres
 
+Bien sûr, voici les corrections pour le texte que vous avez fourni :
+
 ## Administration et gestion des équipes
-#contexte : Dans le cadre d'un utilisateur, j'aimerais pouvoir créer et gérer mon équipe.
-            Depuis la page d'une équipe que je possède, j'aimerai pouvoir modifier les informations de l'équipe tel que le nom, la photo de 
-            profil, les jeux de prédiléctions, mais aussi la possibilité de gérer les membres.
-	    ainsi que la possibilité d'inviter des joueurs à rejoindre mon équipe, une équipe pourra théoriquement acceuillir une nombre illimités de 
-            joueurs qui constitueront un ensemble de joueurs disponibles à inscrire dans les tournois.
+# contexte : 
+Dans le cadre d'un utilisateur, j'aimerais pouvoir créer et gérer mon équipe. Depuis la page d'une équipe que je possède, j'aimerais pouvoir modifier les informations de l'équipe telles que le nom, la photo de profil, les jeux de prédilections, mais aussi la possibilité de gérer les membres, ainsi que la possibilité d'inviter des joueurs à rejoindre mon équipe. Une équipe pourra théoriquement accueillir un nombre illimité de joueurs qui constitueront un ensemble de joueurs disponibles à inscrire dans les tournois.
+
 - Création de l'équipe, on y renseigne les informations de l'équipe.
-- Inscription à une équipe, si on n'y a pas été invité, on peux demander à rejoindre une équipe via un bouton sur la page de l'équipe.
-- Statisque de l'équipe, sur la page de l'équipe on pourra y trouver des statistiques liés au résultats de l'équipe sur les tournois auquels elle a 
-                         participé.
-- Page d'équipe, partie visible à un utilisateur
+- Inscription à une équipe, si on n'y a pas été invité, on peut demander à rejoindre une équipe via un bouton sur la page de l'équipe.
+- Statistiques de l'équipe, sur la page de l'équipe, on pourra y trouver des statistiques liées aux résultats de l'équipe sur les tournois auxquels elle 
+                            a participé.
+- Page d'équipe, partie visible pour un utilisateur.
 
 ## Visualiser le profil d'un joueur
 - Le profil d'un joueur contient les informations du joueur (pseudonyme, réseaux, mail, description)
