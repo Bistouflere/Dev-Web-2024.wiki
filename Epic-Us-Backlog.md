@@ -72,7 +72,7 @@ Dans l'environnement de la plateforme, les utilisateurs souhaitent pouvoir accé
 - **Barre de recherche** : Une barre de recherche spécifique aux joueurs permet aux utilisateurs de rechercher un joueur par son pseudonyme ou d'autres critères.
 - **Filtres** : Des options de filtrage sont disponibles pour affiner la recherche de joueurs en fonction de critères tels que le jeu, le niveau de compétence, etc.
 ##### Maquette :
-<img src="" alt="Description visuelle de la page de recherche de joeurs" width="300">
+<img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212053564663398400/Page_Joueurs.png?ex=65f06fd8&is=65ddfad8&hm=d9e7745315ab29d9558b9bbd1dc80af1df845de8be39bffe622342be707980c3&" alt="Description visuelle de la page de recherche de joeurs" width="300">
 
 ## Administration et gestion des équipes
 
