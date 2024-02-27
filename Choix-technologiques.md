@@ -4,35 +4,34 @@
 + Les spécificités de la technologie choisie sont mises en avant : avantages / inconvénients et comparaison avec minimum deux technologies concurrentes.  
 ```
 
-# 1. Backend
+## 1. Backend
 
-**[Technologies choisies avec justification]**
+**Express et Node.js**
 
-Express, node.js
+### 1.1 Justification du choix 
 
-## 1.1 Justification du choix 
+- **JavaScript Everywhere** : Avec Node.js, je peux utiliser JavaScript à la fois pour le backend et le frontend, offrant ainsi une cohérence dans le développement et réduisant le besoin d'apprendre plusieurs langages ou technologies.
+- **Évolutivité et Performance** : Node.js est connu pour sa scalabilité et sa performance, grâce à son modèle asynchrone basé sur des événements.
+- **Vaste Écosystème** : Node.js possède une vaste bibliothèque de modules disponibles via npm, facilitant l'intégration de fonctionnalités supplémentaires dans mon application.
+- **Express Framework** : Express est un framework minimaliste et flexible qui simplifie le processus de création d'API RESTful et de gestion des routes, des requêtes et des réponses HTTP.
 
-[Cette justification (et toutes celles qui suivent) doit être argumentée avec indication des sources utilisées (par ex. lien vers la biblio spécifiant le n° de la ressource). Elle doit mentionner les technologies concurrentes et indiquer en quoi celle choisie se démarque des autres.  Le choix effectué ne doit pas être trivial.  
+## 2. Backend : base de données
 
-Exemples de ce qu'il ne faut pas faire : 
-"Nous avons choisi Django" 
-- "parce que nous avons fait du Python en Q1 "
-- "parce que nous avions envie d'apprendre cette technologique "
-- "parce que c'est une technologie très utilisée sur Internet ]
+**PostgreSQL**
 
-# 2. Backend : base de données
+### 2.1 Justification du choix 
 
-## 2.1 Justification du choix 
+- **Fiabilité et Robustesse** : PostgreSQL est reconnu pour sa fiabilité, sa robustesse et sa conformité aux normes ACID (Atomicité, Cohérence, Isolation et Durabilité).
+- **Support des Fonctionnalités Avancées** : PostgreSQL offre un large éventail de fonctionnalités avancées, ce qui en fait une solution polyvalente pour les applications web de toutes tailles.
+- **Évolutivité** : PostgreSQL est conçu pour gérer de grandes charges de travail et peut être mis à l'échelle efficacement en fonction des besoins de l'application.
 
-Le choix d'Express.js et de Node.js découle de plusieurs considérations techniques et pratiques. Tout d'abord, l'adoption de Node.js en tant qu'environnement d'exécution permet une utilisation de Javascript du côté client ainsi que du côté serveur, cohérent pour faire du développement full-stack.
+## 3. Frontend
 
-Express.js est particulièrement reconnu pour sa flexibilité et praticité dans la création d'API RESTful.   
+**Vite et React.js**
 
-# 3. Frontend
+### 3.1 Justification du choix
 
-## 3.1 Justification du choix 
-
-Le choix de React.js repose sur sa capacité à simplifier le développement d'interfaces utilisateurs interactives/dynamiques. Le modèle de composants proposés par React.js permet d'avoir un code clair et non répétitif en favorisant la réutilisation et la modularité du code. Cela permet aussi d'avoir une meilleure lisibilité du code ainsi que de réduire les erreurs lors du dev ou des maj de notre application web.
-
-# 4. Autres choix
+- **Vitesse de Développement** : Vite est un outil de build rapide qui offre des temps de compilation instantanés, accélérant ainsi le processus de développement.
+- **Hot Module Replacement (HMR)** : Vite prend en charge le remplacement à chaud des modules, permettant aux modifications apportées au code d'être reflétées instantanément dans le navigateur sans avoir besoin de recharger la page, ce qui améliore l'efficacité du développement.
+- **React pour l'Interface Utilisateur** : React est un framework JavaScript populaire pour la construction d'interfaces utilisateur dynamiques et interactives. Sa syntaxe déclarative et sa composition des composants en font un choix attrayant pour le développement frontend moderne.
 
