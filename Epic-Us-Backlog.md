@@ -55,6 +55,10 @@ Dans le cadre d'un utilisateur, j'aimerais pouvoir créer et gérer mon équipe.
                             a participé.
 - Page d'équipe, partie visible pour un utilisateur.
 
+# maquette :
+ 
+![Description visuelle de la page de gestion d'une équipe](https://cdn.discordapp.com/attachments/1204437569266393139/1212039304130601011/Team_profile.png?ex=65f06290&is=65dded90&hm=21c4632afcb3191caa46330057c82be44d5027998529cc5f77b6896f360ddf64&)
+
 ## Visualiser le profil d'un joueur
 - Le profil d'un joueur contient les informations du joueur (pseudonyme, réseaux, mail, description)
 - Possibilité de "suivre" un joueur
