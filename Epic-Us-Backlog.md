@@ -20,7 +20,7 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)
 
 ## Gestion de la création et administration des tournois
-# contexte:
+### contexte:
 Donner la possibilité aux utilisateurs de créer et gérer un tournoi. Les équipes doivent avoir la possibilité d'inscrire le résultat des matchs dans l'onglet tournoi, cependant l'organisateur doit pouvoir modifier les résultats deja inscrit. L'utilisateur doit pouvoir donner les droits d'admin de son tournoi à d'autre utilisateurs. Si il le veut, le détenteur du tournoi pourra également décidé de créer un tournoi sous invitation, ouvert à tous ou limité à certain utilisateurs. Une équipe peut participer dans plusieurs tournois mais un joueur peut uniquement participer à un tournoi à la fois
 
 - Création d'un tournoi avec le nombre de participant, le format compétitif,...
@@ -32,6 +32,7 @@ Donner la possibilité aux utilisateurs de créer et gérer un tournoi. Les équ
 - Gestion du format de tournoi (bracket, pool, ronde suisse)
 
 ## Créer mon compte
+### Contexte :
 - Définir les informations personnelles (pseudonyme, réseaux, mail, description)
 
 ## Rechercher un tournoi - une équipe - un joueur
@@ -46,7 +47,7 @@ Donner la possibilité aux utilisateurs de créer et gérer un tournoi. Les équ
   - L'onglet comprend des filtres
 
 ## Administration et gestion des équipes
-# contexte : 
+### contexte : 
 Dans le cadre d'un utilisateur, j'aimerais pouvoir créer et gérer mon équipe. Depuis la page d'une équipe que je possède, j'aimerais pouvoir modifier les informations de l'équipe telles que le nom, la photo de profil, les jeux de prédilections, mais aussi la possibilité de gérer les membres, ainsi que la possibilité d'inviter des joueurs à rejoindre mon équipe. Une équipe pourra théoriquement accueillir un nombre illimité de joueurs qui constitueront un ensemble de joueurs disponibles à inscrire dans les tournois.
 
 - Création de l'équipe, on y renseigne les informations de l'équipe.
@@ -55,7 +56,7 @@ Dans le cadre d'un utilisateur, j'aimerais pouvoir créer et gérer mon équipe.
                             a participé.
 - Page d'équipe, partie visible pour un utilisateur.
 
-# maquette :
+### maquette :
  
 <img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212039304130601011/Team_profile.png?ex=65f06290&is=65dded90&hm=21c4632afcb3191caa46330057c82be44d5027998529cc5f77b6896f360ddf64" alt="Description visuelle de la page de gestion d'une équipe" width="300">
 
@@ -68,7 +69,7 @@ Dans le cadre d'un utilisateur, j'aimerais pouvoir créer et gérer mon équipe.
 - La page comprend un bouton d'inscription
 
 ## Fonctionnalités Admin
-# Contexte :
+### Contexte :
 Les admins ont la capacité et la grande responsabitlité de pouvoir gérer et régler les conflits grâce a leur permissions plus élevée. Ils peuvent entre autre bannir des joueurs, supprimer un tournoi/équipe si débordement. Un grand pouvoir implique de grandes responsabilités.
 - Pouvoir modifier le profil d'autre utilisateur
 - Pouvoir modifier le profil de différentes équipes
