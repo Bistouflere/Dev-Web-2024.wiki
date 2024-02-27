@@ -28,22 +28,11 @@ Donner la possibilité aux utilisateurs de créer et gérer un tournoi. Les équ
 ### Contexte : 
 Donner la possibilité aux joueurs de créer et gérer les informations de leur compte. Le joueur doit avoir la possibilité de modifier ses informations personnelles, supprimer ainsi que visualiser les statistiques de son compte. Il doit aussi pouvoir se connecter et se déconnecter.
 
-## Créer mon compte
-
-### Contexte :
-- Définir les informations personnelles (pseudonyme, réseaux, mail, description)
-
-## Gestion de mon compte
-
-### Contexte :
-- Modifier les informations personnelles (pseudonyme, réseaux, mail, description)
-- Modifier mon mot de passe
-- Supprimer le compte
-
-## Connexion/Déconnexion au compte :
-
-### Contexte :
-- Pouvoir me connecter ou me déconnecter de mon compte
+* Définir les informations personnelles (pseudonyme, réseaux, mail, description)
+* Modifier les informations personnelles (pseudonyme, réseaux, mail, description)
+* Modifier les informations de connexions (mot de passe)
+* Supprimer le compte
+* Pouvoir me connecter ou me déconnecter de mon compte
 
 ## Rechercher un tournoi - une équipe - un joueur
 
