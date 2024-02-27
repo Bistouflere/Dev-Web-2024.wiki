@@ -22,18 +22,17 @@ Exemples de ce qu'il ne faut pas faire :
 
 # 2. Backend : base de données
 
-**[Technologies choisies avec justification]**
-
 ## 2.1 Justification du choix 
+
+Le choix d'Express.js et de Node.js découle de plusieurs considérations techniques et pratiques. Tout d'abord, l'adoption de Node.js en tant qu'environnement d'exécution permet une utilisation de Javascript du côté client ainsi que du côté serveur, cohérent pour faire du développement full-stack.
+
+Express.js est particulièrement reconnu pour sa flexibilité et praticité dans la création d'API RESTful.   
 
 # 3. Frontend
 
-**[Technologies choisies avec justification]**
-
-react
-
 ## 3.1 Justification du choix 
 
+Le choix de React.js repose sur sa capacité à simplifier le développement d'interfaces utilisateurs interactives/dynamiques. Le modèle de composants proposés par React.js permet d'avoir un code clair et non répétitif en favorisant la réutilisation et la modularité du code. Cela permet aussi d'avoir une meilleure lisibilité du code ainsi que de réduire les erreurs lors du dev ou des maj de notre application web.
 
 # 4. Autres choix
 
