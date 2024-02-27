@@ -29,6 +29,7 @@ Gérer la possibilité des utilisateurs de créé un tournoi et de le géré. Il
 - Construction d'arbre de bracket d'un tournoi
 - affichage d'un arbre de bracket
 - gestion d'un match dans le tournoi (déclaration vainqueur, enregistrement du score final)
+- Gestion du format de tournoi (bracket, pool, ronde suisse)
 
 
 ## Créer mon équipe
