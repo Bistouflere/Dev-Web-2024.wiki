@@ -56,7 +56,7 @@ Dans l'environnement de la plateforme, les utilisateurs souhaitent pouvoir accé
 - **Barre de recherche** : Une barre de recherche en haut de la page permet aux utilisateurs de trouver un tournoi spécifique en saisissant des mots-clés.
 - **Filtres** : Des options de filtrage sont disponibles pour trier les tournois par jeu, date, région, etc.
 ##### Maquette :
-<img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212059599486718023/accueil.png?ex=65f07577&is=65de0077&hm=ea0a7bc4c81d962b3aed46d68d8f1439d39717b6eb57ae83a2560bac726d7d4e&" alt="Description visuelle de la page de recherche de tournois" width="300">
+<img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212075030532595743/accueil_1.png?ex=65f083d6&is=65de0ed6&hm=41ea054f1c7e8477a036311d705a691408fa6ec0207114051499036be06029b7&" alt="Description visuelle de la page de recherche de tournois" width="300">
 
 #### Recherche d'équipes :
 
