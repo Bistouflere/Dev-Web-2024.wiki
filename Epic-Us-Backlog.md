@@ -44,7 +44,6 @@ Dans l'environnement de la plateforme, les utilisateurs souhaitent pouvoir accé
 - **Affichage des équipes** : Sur la page dédiée aux équipes, les utilisateurs peuvent consulter une liste d'équipes avec des informations telles que le nom, la photo de profil et les jeux de prédilection.
 - **Barre de recherche** : Une barre de recherche dédiée aux équipes permet aux utilisateurs de rechercher une équipe par son nom ou d'autres critères.
 - **Filtres** : Des filtres sont disponibles pour affiner la recherche d'équipes en fonction de critères tels que le jeu, le niveau de compétition, etc.
-
 #### Recherche de joueurs :
 
 - **Affichage des joueurs** : Sur la page des joueurs, une liste de profils de joueurs est présentée avec des détails comme le pseudonyme, la photo de profil et les jeux préférés.
