@@ -18,6 +18,13 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 # 2. EPICs
 
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)
+## Gestion de la création et administration des tournois
+- Création d'un tournoi
+- gestion des droits d'accès utilisateur et admin d'un tournoi
+- Système de seeding
+- Construction d'arbre de bracket d'un tournoi
+- affichage d'un arbre de bracket
+- gestion d'un match dans le tournoi (déclaration vainqueur, enregistrement du score final)
 
 ## Créer mon tournoi
 - Création via un formulaire
