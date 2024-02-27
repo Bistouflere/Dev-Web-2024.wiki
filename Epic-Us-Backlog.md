@@ -20,7 +20,7 @@ _[La descriptions des différents types d'utilisateurs de l'application, par exe
 _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien comprendre globalement l'application. La liste des fonctionnalités ("User Stories) des Epic est listée. (Le détail n'est pas obligatoire dans un premier temps.)
 
 ## Gestion de la création et administration des tournois
-#contexte:
+# contexte:
 Gérer la possibilité des utilisateurs de créé un tournoi et de le géré. Il doit également avoir la possibilité d'inscrire le résultat des matchs L'utilisateur doit pouvoir donner des droits d'admin de son tournoi à d'autre utilisateurs. Si il le veut, le détenteur du tournoi pourra également décidé de créer un tournoi sous invitation, ouvert à tous ou limité à certain utilisateurs.
 
 - Création d'un tournoi avec le nombre de participant, le format compétitif,...
