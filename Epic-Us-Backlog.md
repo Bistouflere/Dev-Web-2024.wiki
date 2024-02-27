@@ -21,7 +21,7 @@ _Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien 
 
 ## Gestion de la création et administration des tournois
 # contexte:
-Gérer la possibilité des utilisateurs de créé un tournoi et de le géré. Il doit également avoir la possibilité d'inscrire le résultat des matchs L'utilisateur doit pouvoir donner des droits d'admin de son tournoi à d'autre utilisateurs. Si il le veut, le détenteur du tournoi pourra également décidé de créer un tournoi sous invitation, ouvert à tous ou limité à certain utilisateurs.
+Donner la possibilité aux utilisateurs de créer et gérer un tournoi. Les équipes doivent avoir la possibilité d'inscrire le résultat des matchs dans l'onglet tournoi, cependant l'organisateur doit pouvoir modifier les résultats deja inscrit. L'utilisateur doit pouvoir donner les droits d'admin de son tournoi à d'autre utilisateurs. Si il le veut, le détenteur du tournoi pourra également décidé de créer un tournoi sous invitation, ouvert à tous ou limité à certain utilisateurs. Une équipe peut participer dans plusieurs tournois mais un joueur peut uniquement participer à un tournoi à la fois
 
 - Création d'un tournoi avec le nombre de participant, le format compétitif,...
 - Gestion des droits d'accès utilisateur et admin d'un tournoi
