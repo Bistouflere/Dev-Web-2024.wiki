@@ -15,19 +15,35 @@ _[Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien
 ### Contexte:
 Donner la possibilité aux utilisateurs de créer et gérer un tournoi. Les équipes doivent avoir la possibilité d'inscrire le résultat des matchs dans l'onglet tournoi, cependant l'organisateur doit pouvoir modifier les résultats déjà inscrits. L'utilisateur doit pouvoir donner les droits d'admin de son tournoi à d'autres utilisateurs. S'il le veut, le détenteur du tournoi pourra également décider de créer un tournoi sous invitation, ouvert à tous ou limité à certains utilisateurs. Une équipe peut participer dans plusieurs tournois mais un joueur peut uniquement participer à un tournoi à la fois.
 
-#### Création d'un tournoi
-- **Formulaire de création** : un formulaire permettant de créer son tournoi en lui donnant un nom, une date de début, un jeu, un nombre de participant,...
-- **Système d'administration des tournois** : le créateur de tournoi peut désigner d'autre utilisateurs pour l'assister dans la gestion du tournoi.
+- Création d'un tournoi avec le nombre de participant, le format compétitif, ...
+- Gestion des droits d'accès utilisateur et admin d'un tournoi
+- Système de seeding
+- Construction d'un arbre de bracket d'un tournoi
+- Affichage d'un arbre de bracket
+- Gestion d'un match dans le tournoi (déclaration du vainqueur, enregistrement du score final)
+- Gestion du format de tournoi (bracket, pool, ronde suisse)
 
-#### Système de tournoi
-- **Seeding** : le seeding d'un tournoi peut être fait à la main ou automatique basée sur les résultat du joueur enregistré sur le site.
-- **Construction de l'arbre de bracket** : l'arbre de tournoi peut être visualisé et modifié. Son format dépends du format compétitif du tournoi choisi lors de la création de celui-ci.
-- **Match du tournoi** : les joueurs peuvent marquer le résultat de leur match joué.
+## Gestion de la création et administration des comptes
+
+### Contexte : 
+Donner la possibilité aux joueurs de créer et gérer les informations de leur compte. Le joueur doit avoir la possibilité de modifier ses informations personnelles, supprimer ainsi que visualiser les statistiques de son compte. Il doit aussi pouvoir se connecter et se déconnecter.
 
 ## Créer mon compte
 
 ### Contexte :
 - Définir les informations personnelles (pseudonyme, réseaux, mail, description)
+
+## Gestion de mon compte
+
+### Contexte :
+- Modifier les informations personnelles (pseudonyme, réseaux, mail, description)
+- Modifier mon mot de passe
+- Supprimer le compte
+
+## Connexion/Déconnexion au compte :
+
+### Contexte :
+- Pouvoir me connecter ou me déconnecter de mon compte
 
 ## Rechercher un tournoi - une équipe - un joueur
 
@@ -45,6 +61,7 @@ Dans l'environnement de la plateforme, les utilisateurs souhaitent pouvoir accé
 - **Affichage des équipes** : Sur la page dédiée aux équipes, les utilisateurs peuvent consulter une liste d'équipes avec des informations telles que le nom, la photo de profil et les jeux de prédilection.
 - **Barre de recherche** : Une barre de recherche dédiée aux équipes permet aux utilisateurs de rechercher une équipe par son nom ou d'autres critères.
 - **Filtres** : Des filtres sont disponibles pour affiner la recherche d'équipes en fonction de critères tels que le jeu, le niveau de compétition, etc.
+
 #### Recherche de joueurs :
 
 - **Affichage des joueurs** : Sur la page des joueurs, une liste de profils de joueurs est présentée avec des détails comme le pseudonyme, la photo de profil et les jeux préférés.
