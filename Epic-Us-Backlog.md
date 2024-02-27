@@ -16,11 +16,17 @@ _[Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien
 Donner la possibilité aux utilisateurs de créer et gérer un tournoi. Les équipes doivent avoir la possibilité d'inscrire le résultat des matchs dans l'onglet tournoi, cependant l'organisateur doit pouvoir modifier les résultats déjà inscrits. L'utilisateur doit pouvoir donner les droits d'admin de son tournoi à d'autres utilisateurs. S'il le veut, le détenteur du tournoi pourra également décider de créer un tournoi sous invitation, ouvert à tous ou limité à certains utilisateurs. Une équipe peut participer dans plusieurs tournois mais un joueur peut uniquement participer à un tournoi à la fois.
 
 #### Création de tournoi
+
 **formulaire de création de tournoi** : un formulaire permettant de créer un tournoi en y indiquant son nom, sa date de début, son jeu, son nombre de participants,...
+
 **système d'administration de tournoi** : Permet de donner des droits sur le tournoi à d'autre utilisateurs afin d'être plusieurs à l'adiministration d'un tournoi.
+
 #### administration d'un tournoi
+
 **seeding** : le seeding d'un tournoi peut être effectué manuellement ou automatiquement basé sur les résultats des joueurs enregistrés sur le site.
+
 **arbre de bracket** : la contruction et visualisation du bracket du tournoi est automatisé mais peut être modifié.
+
 **match de tournoi** : les joueurs d'un match peuvent déclarer le résultat de leur match et déclarer un vainqueur.
 
 ## Gestion de la création et administration des comptes
