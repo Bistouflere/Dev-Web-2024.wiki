@@ -56,21 +56,23 @@ Dans l'environnement de la plateforme, les utilisateurs souhaitent pouvoir accé
 - **Barre de recherche** : Une barre de recherche en haut de la page permet aux utilisateurs de trouver un tournoi spécifique en saisissant des mots-clés.
 - **Filtres** : Des options de filtrage sont disponibles pour trier les tournois par jeu, date, région, etc.
 
+<img src="" alt="Description visuelle de la page de recherche de tournois" width="300">
+
 #### Recherche d'équipes :
 
 - **Affichage des équipes** : Sur la page dédiée aux équipes, les utilisateurs peuvent consulter une liste d'équipes avec des informations telles que le nom, la photo de profil et les jeux de prédilection.
 - **Barre de recherche** : Une barre de recherche dédiée aux équipes permet aux utilisateurs de rechercher une équipe par son nom ou d'autres critères.
 - **Filtres** : Des filtres sont disponibles pour affiner la recherche d'équipes en fonction de critères tels que le jeu, le niveau de compétition, etc.
 
+<img src="" alt="Description visuelle de la page de recherche d'équipes" width="300">
+
 #### Recherche de joueurs :
 
 - **Affichage des joueurs** : Sur la page des joueurs, une liste de profils de joueurs est présentée avec des détails comme le pseudonyme, la photo de profil et les jeux préférés.
 - **Barre de recherche** : Une barre de recherche spécifique aux joueurs permet aux utilisateurs de rechercher un joueur par son pseudonyme ou d'autres critères.
 - **Filtres** : Des options de filtrage sont disponibles pour affiner la recherche de joueurs en fonction de critères tels que le jeu, le niveau de compétence, etc.
-
-#### Maquette :
-
-<img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212044846622052362/Team_profile_1.png?ex=65f067ba&is=65ddf2ba&hm=43b96300c9c20dde12dc9454591203afffb63f7982509ee59d1dcf48b379e870&" alt="Description visuelle de la page de recherche" width="300">
+##### Maquette :
+<img src="" alt="Description visuelle de la page de recherche de joeurs" width="300">
 
 ## Administration et gestion des équipes
 
