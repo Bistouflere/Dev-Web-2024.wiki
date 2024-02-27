@@ -58,8 +58,9 @@ Gérer la possibilité des utilisateurs de créé un tournoi et de le géré. Il
             joueurs qui constitueront un ensemble de joueurs disponibles à inscrire dans les tournois.
 - Création de l'équipe, on y renseigne les informations de l'équipe.
 - Inscription à une équipe, si on n'y a pas été invité, on peux demander à rejoindre une équipe via un bouton sur la page de l'équipe.
-- Statisque de l'équipe, sur la page de l'équipe
-- Visualisation team
+- Statisque de l'équipe, sur la page de l'équipe on pourra y trouver des statistiques liés au résultats de l'équipe sur les tournois auquels elle a 
+                         participé.
+- Page d'équipe, partie visible à un utilisateur
 
 ## Visualiser le profil d'un joueur
 - Le profil d'un joueur contient les informations du joueur (pseudonyme, réseaux, mail, description)
