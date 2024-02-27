@@ -29,6 +29,10 @@ Donner la possibilité aux utilisateurs de créer et gérer un tournoi. Les équ
 
 **match de tournoi** : les joueurs d'un match peuvent déclarer le résultat de leur match et déclarer un vainqueur.
 
+<img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212053522166579271/creation_tournoi.png?ex=65f06fce&is=65ddface&hm=fd5c7148c61af05572bc8e4951993d54901b8ea484717c31a4242d6f9b5132da&" alt="Description visuelle du formulaire de création du tournoi" width="300">
+<img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212053522531487805/mes_tournoi.png?ex=65f06fce&is=65ddface&hm=cf7703b601ad0ff2d2fb2a6078fe471d6fd1fd3f53294343aae2e2e60d9eaf3c&" alt="Description visuelle de la page de gestion de mes tournois" width="300">
+<img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212053522900721775/mon_tournoi.png?ex=65f06fce&is=65ddface&hm=fa0ff615d3893a2750594a24bcf3c90ab8a3b2518d67c1271dffc43ca1da83dc&" alt="Description visuelle de la page de gestion d'un tournoi que je posséde" width="300">
+
 ## Gestion de la création et administration des comptes
 
 ### Contexte : 
@@ -51,7 +55,7 @@ Dans l'environnement de la plateforme, les utilisateurs souhaitent pouvoir accé
 - **Barre de recherche** : Une barre de recherche en haut de la page permet aux utilisateurs de trouver un tournoi spécifique en saisissant des mots-clés.
 - **Filtres** : Des options de filtrage sont disponibles pour trier les tournois par jeu, date, région, etc.
 ##### Maquette :
-<img src="" alt="Description visuelle de la page de recherche de tournois" width="300">
+<img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212055614633545829/Page_Tournois.png?ex=65f071c1&is=65ddfcc1&hm=e82904f41dca5040024ba18061be3d2ff4763ad4e29f727923e141ae7e8e3e82&" alt="Description visuelle de la page de recherche de tournois" width="300">
 
 #### Recherche d'équipes :
 
