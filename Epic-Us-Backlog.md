@@ -18,7 +18,8 @@ Donner la possibilité aux utilisateurs de créer et gérer un tournoi. Les équ
 #### Création d'un tournoi
 - **formulaire de création** : un formulaire permettant de créer son tournoi en lui donnant un nom, une date de début, un jeu, un nombre de participant,...
 - **système d'administration des tournois** : le créateur de tournoi peut désigner d'autre utilisateurs pour l'assister dans la gestion du tournoi.
-####système de tournoi
+
+#### système de tournoi
 - **seeding** : le seeding d'un tournoi peut être fait à la main ou automatique basée sur les résultat du joueur enregistré sur le site.
 - **construction de l'arbre de bracket** : l'arbre de tournoi peut être visualisé et modifié. Son format dépends du format compétitif du tournoi choisi lors de la création de celui-ci.
 - **match du tournoi** : les joueurs peuvent marquer le résultat de leur match joué.
