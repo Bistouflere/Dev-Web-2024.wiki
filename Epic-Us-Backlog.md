@@ -16,12 +16,12 @@ _[Chaque étudiant décrit ici un EPIC, avec les maquettes associées, pour bien
 Donner la possibilité aux utilisateurs de créer et gérer un tournoi. Les équipes doivent avoir la possibilité d'inscrire le résultat des matchs dans l'onglet tournoi, cependant l'organisateur doit pouvoir modifier les résultats déjà inscrits. L'utilisateur doit pouvoir donner les droits d'admin de son tournoi à d'autres utilisateurs. S'il le veut, le détenteur du tournoi pourra également décider de créer un tournoi sous invitation, ouvert à tous ou limité à certains utilisateurs. Une équipe peut participer dans plusieurs tournois mais un joueur peut uniquement participer à un tournoi à la fois.
 
 #### Création d'un tournoi
-- **formulaire de création**: un formulaire permettant de créer son tournoi en lui donnant un nom, une date de début, un jeu, un nombre de participant,...
-- **système d'administration des tournois**: le créateur de tournoi peut désigner d'autre utilisateurs pour l'assister dans la gestion du tournoi.
+- **formulaire de création** : un formulaire permettant de créer son tournoi en lui donnant un nom, une date de début, un jeu, un nombre de participant,...
+- **système d'administration des tournois** : le créateur de tournoi peut désigner d'autre utilisateurs pour l'assister dans la gestion du tournoi.
 ####système de tournoi
-- **seeding**: le seeding d'un tournoi peut être fait à la main ou automatique basée sur les résultat du joueur enregistré sur le site.
-- **construction de l'arbre de bracket**: l'arbre de tournoi peut être visualisé et modifié. Son format dépends du format compétitif du tournoi choisi lors de la création de celui-ci.
-- **match du tournoi**: les joueurs peuvent marquer le résultat de leur match joué.
+- **seeding** : le seeding d'un tournoi peut être fait à la main ou automatique basée sur les résultat du joueur enregistré sur le site.
+- **construction de l'arbre de bracket** : l'arbre de tournoi peut être visualisé et modifié. Son format dépends du format compétitif du tournoi choisi lors de la création de celui-ci.
+- **match du tournoi** : les joueurs peuvent marquer le résultat de leur match joué.
 
 ## Créer mon compte
 
