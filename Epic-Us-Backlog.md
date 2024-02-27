@@ -68,7 +68,12 @@ Dans le cadre d'un utilisateur, j'aimerais pouvoir créer et gérer mon équipe.
 - La page comprend un bouton d'inscription
 
 ## Fonctionnalités Admin
-- 
+# Contexte :
+Les admins ont la capacité et la grande responsabitlité de pouvoir gérer et régler les conflits grâce a leur permissions plus élevée. Ils peuvent entre autre bannir des joueurs, supprimer un tournoi/équipe si débordement. Un grand pouvoir implique de grandes responsabilités.
+- Pouvoir modifier le profil d'autre utilisateur
+- Pouvoir modifier le profil de différentes équipes
+- Pouvoir modifier les données d'un tournoi
+- Pouvoir certfier une équipe/joueur
 # 3. User Stories
 
 _Mettre ici le lien vers le logiciel que vous utiliser pour définir votre backlog, ou décrire directement les US ici i c'est votre choix._
