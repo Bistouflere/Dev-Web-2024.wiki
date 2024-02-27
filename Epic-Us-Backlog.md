@@ -88,16 +88,6 @@ Dans le cadre d'un utilisateur, j'aimerais pouvoir créer et gérer mon équipe.
 
 <img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212039304130601011/Team_profile.png?ex=65f06290&is=65dded90&hm=21c4632afcb3191caa46330057c82be44d5027998529cc5f77b6896f360ddf64" alt="Description visuelle de la page de gestion d'une équipe" width="300">
 
-## Visualiser le profil d'un joueur
-
-- Le profil d'un joueur contient les informations du joueur (pseudonyme, réseaux, mail, description)
-- Possibilité de "suivre" un joueur
-
-## Visualiser les tournois ouverts ou fermés
-
-- La page d'un tournoi contient l'arbre en cours du tournoi (nom de l'équipe, nombre de BO gagnés)
-- La page comprend un bouton d'inscription
-
 ## Fonctionnalités Admin
 
 ### Contexte :
