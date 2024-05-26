@@ -13,7 +13,7 @@ Nom | Pseudo Github | US personnelle décrite | US personelle implémentée
 
 ## Description du projet
 
-Une plateforme d'organisation de tournoi en ligne. Cette plateforme regroupe de nombreux outils permettant de créer et voir son tournoi notamment :
+MadBracket est une plateforme d'organisation et de gestion de tournoi en ligne. Cette plateforme regroupe de nombreux outils permettant de créer et voir son tournoi notamment :
    - Le choix du jeu
    - Le choix du format
    - Des inscriptions (ouvertes ou fermé)
