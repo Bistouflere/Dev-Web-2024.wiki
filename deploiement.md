@@ -19,9 +19,9 @@ Nous avons choisi d'héberger notre backend et notre serveur web sur un seul et 
 
 [Schéma + explication de la méthodologie de déploiement du code sur le serveur.  Quand le code est-il déployé/mis à jour?  Quelles sont les étapes?  Les outils utilisés?  Avez-vous mis de l'automatisation en place? ]
 
-Nous n'avons pas d'automatisation pour le déploiement de notre code. Lorsque le code est prêt à être déployé, nous exécutons la commande npm run build dans le dossier racine du projet. Ensuite, nous nous connectons en FTP au VPS et remplaçons les fichiers présents sur le serveur.
+Nous n'avons pas d'automatisation pour le déploiement de notre code. Lorsque le code est prêt à être déployé, nous exécutons la commande `npm run build` dans le dossier racine du projet. Ensuite, nous nous connectons en FTP au VPS et remplaçons les fichiers présents sur le serveur.
 
-Le front-end est servi via [NGINX](https://nginx.org/en/), ce qui permet un rafraîchissement automatique des modifications. En revanche, le backend est géré par [PM2](https://pm2.keymetrics.io/), un gestionnaire de processus Node.js. Par conséquent, après avoir mis à jour le backend, nous devons redémarrer l'instance en utilisant la commande pm2 restart backend.
+Le front-end est servi via [NGINX](https://nginx.org/en/), ce qui permet un rafraîchissement automatique des modifications. En revanche, le backend est géré par [PM2](https://pm2.keymetrics.io/), un gestionnaire de processus Node.js. Par conséquent, après avoir mis à jour le backend, nous devons redémarrer l'instance en utilisant la commande `pm2 restart backend`.
 
 ## 3. Automatisation (CI/CD)
 
