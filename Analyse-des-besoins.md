@@ -19,6 +19,8 @@
 ## 1.1 Présentation du client 
 
 [notamment son domaine d'activité, son entreprise, etc... ]
+Notre client, Ruben Schmetz, est un joueur régulier de jeux vidéos, il participe compétitivement à des tournois en ligne pour l'équipe "La Hoop".
+Il organise aussi occasionnellement des tournois amicaux, c'est pourquoi notre projet lui a semblé être intéressant 
 
 ## 1.2 Contacts avec le client
 
@@ -40,9 +42,17 @@ _[prises de notes importantes, à mettre sur le wiki, même si brouillonnes, sou
 
 ## 2.1 Contexte
 
+Dans un cadre non compétitif, notre client aime organiser des tournois regroupant plusieurs équipes sur une multitude de jeux différents. Il aimerais faciliter la gestion de ses tournois et automatiser certaines démarches, notamment la création d'un bracket ou l'inscription des équipes.
+
 ## 2.2. Description du besoin 
 
-_[claire et complète + comment il se débrouille actuellement]_
+Dans l'état actuel, l'administration des tournois du client se font sur papier ; le client inscrit les équipes ainsi que leurs composition sur une feuille de papier. Puis, selon l'avancement du tournoi et jeux remportés par les équipes, les points sont eux aussi comptabilisé sur papier.
+Quand au déroulement d'un tournoi sur un jeu unique, le bracket est imaginé par le client et dessiner sur papier.
+
+Pour palier à cette méthode, le client demande ceci : 
+- Un site ou il est possible de créer et administrer différents tournois 
+- Un moyen pour les joueurs de créer leurs équipe et de pouvoir ainsi s'inscrire à un tournoi
+- La création automatique d'un bracket au lancement d'un tournoi
 
 ## 2.3. Solution imaginée avec le client 
 
