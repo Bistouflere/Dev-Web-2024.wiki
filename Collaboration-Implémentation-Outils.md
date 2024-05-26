@@ -44,9 +44,10 @@ QUALITE DU CODE [A COMPLETER CI-DESSOUS]
 
 # 1. Organisation du groupe
 
-_[Présentation de la manière dont votre groupe s'organise : réunions, communications, planification...]_
+Le minumum de session de travail dans une semaine était les 4 heures dédiées dans notre horaire scolaire le mardi après-midi. Chaque membres avaient ensuite le choix de faire du travail chez lui. Lors de semaines chargées, il est arrivé que des sessions de groupe supplémentaires aient été organisées en week-end. Le mardi servait à organiser le travail de chaque membre du groupe pour la semaine et la planification était basée sur les demandes hebdomadaires du coach.
 
 # 2. Ambiance dans le groupe
+
 
 _[Est-ce que tout se passe bien ? Quels problèmes avez-vous rencontrés ? Comment le avez-vous résolus ? Est-ce que tout le monde a l'impression que le groupe est suffisamment organisé ? Que les autres travaillent suffisamment ? Sinon, quelles solutions aimeriez-vous mettre en place ?]_
 
