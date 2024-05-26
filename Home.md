@@ -4,7 +4,7 @@
 
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
-[Fontaine Simon] | [Simon-fontaine] | [Lien US](https://github.com/users/Bistouflere/projects/3/views/1?pane=issue&itemId=53584060)] | [Lien US] 
+[Fontaine Simon] | [Simon-fontaine] | [Lien US](https://github.com/users/Bistouflere/projects/3/views/1?pane=issue&itemId=53584060) | [Lien US] 
 [Patureau Bastien] | [bpatureau] | [Lien US] | [Lien US] 
 [Ladriere Guillaume] | [Guignome54] | [Lien US] | [Lien US] 
 [Lévêque Quentin] | [Quentiinlvq] | [https://github.com/users/Bistouflere/projects/3/views/1?pane=issue&itemId=53583659] | [https://madbracket.xyz/users/user_2f6fkmvmQOAV86nVDpB0v9TM2a4] 
