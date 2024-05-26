@@ -25,4 +25,4 @@ Le front-end est servi via [NGINX](https://nginx.org/en/), ce qui permet un rafr
 
 ## 3. Automatisation (CI/CD)
 
-
+Nous n'avons pas de processus d'automatisation.
