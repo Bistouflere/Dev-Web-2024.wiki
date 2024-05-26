@@ -26,7 +26,7 @@
 	- [5.a API](https://github.com/Bistouflere/Dev-Web-2024/wiki/API)
 	- [5.b US persos détaillées](https://github.com/Bistouflere/Dev-Web-2024/wiki/Us-personelles)
 6. 
-	- [6.a Déploiement](https://github.com/Bistouflere/Dev-Web-2024/wiki/deploiement)
+	- [6.a Déploiement](https://github.com/Bistouflere/Dev-Web-2024/wiki/déploiement)
 	- [6.b Collaboration, implémentation, outils](https://github.com/Bistouflere/Dev-Web-2024/wiki/Collaboration-Implémentation-Outils)
 7. 
 	- [Présentations et Vidéos US perso](https://github.com/Bistouflere/Dev-Web-2024/wiki/US-personelles-videos)
