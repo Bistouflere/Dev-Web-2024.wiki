@@ -56,22 +56,29 @@ Pour palier à cette méthode, le client demande ceci :
 
 ## 2.3. Solution imaginée avec le client 
 
-_[bien expliquer l'objectif du projet, mieux avec des maquettes dès que possible pour mieux visualiser l'objectif, que ce soit des photos de dessins, faites avec un outils, etc...]_
+Après discussion avec le client, il a été convenu de séparer le site en plusieurs onglets : 
+
+Acceuil ![Acceuil - img](https://cdn.discordapp.com/attachments/1204437569266393139/1244297957809848401/accueil.png?ex=66549a47&is=665348c7&hm=a72707385e6f653c243c3474ac8739acd10dd2e6b8377f6a311cb1143a8511ad&)
 
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
-_En quoi est-ce que développer votre projet a de la valeur et répond spécifiquement aux besoins du client ?_
+
+Ce projet permet un de faciliter grandement l'organisation et l'administration des tournois pour le client, en plus de proposer une alternative plus moderne.
 
 ## 2.5. Contraintes 
 
-_[technologies, demandes du client, performances, budgétaires, langues, documentation, planning, etc...]_
+Le client étant peu familier avec la technologie, il n'a pas émis de contraintes particulières quand à l'utilisation des technologies qui composent le site.
 
 ## 2.6. Alternatives existantes
- 
-_[avec comparaisons d'autres applications similaires existantes + mise en valeur de ce projet-ci]_
+
+Plusieurs sites offrant des fonctionnalitées similaires : 
+https://www.start.gg/
+https://challonge.com/fr
+https://www.toornament.com/fr/
+
+Madbracket offre une interface simple et intuitive en plus d'être totalement gratuit, il permet à n'importe quel visiteur de s'inscrire et de commencer à former son équipe pour concourir dans le/les tournois de son choix, ou bien d'organiser lui même le tournoi de ses rêves.µ
 
 ## 2.7. Objectifs long terme de ce projet 
-
-_[S'il y en a, quid du suivi, de la maintenance, du coût ?]_
+Le projet sera probablement utilisé localement et non hébergé, ce qui rend son coût de maintenance nul. 
 
 ## 2.8. Présentation des principes de conception UI et du Design
 
