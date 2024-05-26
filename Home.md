@@ -5,7 +5,7 @@
 Nom | Pseudo Github | US personnelle décrite | US personelle implémentée 
 --- | ------------- | ---------- | -------------- 
 [Fontaine Simon] | [Simon-fontaine] | [Lien US](https://github.com/users/Bistouflere/projects/3/views/1?pane=issue&itemId=53584060) | [Lien US](https://madbracket.xyz/users) 
-[Patureau Bastien] | [bpatureau] | [Lien US]() | [Lien US]()
+[Patureau Bastien] | [bpatureau] | [Lien US](https://github.com/users/Bistouflere/projects/3/views/1?pane=issue&itemId=54646874) | [Lien US](https://madbracket.xyz/dashboard/tournaments/create)
 [Ladriere Guillaume] | [Guignome54] | [Lien US](https://github.com/users/Bistouflere/projects/3?pane=issue&itemId=53850106) | [Lien US](https://madbracket.xyz/users/user_2f04zDgK6au6PrWu6K9Wo07LJa1) 
 [Lévêque Quentin] | [Quentiinlvq] | [Lien US](https://github.com/users/Bistouflere/projects/3/views/1?pane=issue&itemId=53583659) | [Lien US](https://madbracket.xyz/users/user_2f6fkmvmQOAV86nVDpB0v9TM2a4) 
 [Truong Timothy] | [Bistouflere] | [Lien US](https://github.com/users/Bistouflere/projects/3/views/1?pane=issue&itemId=53583984) | [Lien US](https://madbracket.xyz/tournaments)
