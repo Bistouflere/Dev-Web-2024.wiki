@@ -12,6 +12,7 @@
 ## 1. Choix du serveur d'hébergement
 
 [Présentation et justification du serveur choisi : configuration matérielle, prix, garanties fournies par le fournisseur, ...]
+
 Nous avons choisi d'héberger notre backend et notre serveur web sur un seul et même VPS. Nous avons opté pour l'hébergeur allemand Hetzner. Nous avons sélectionné une formule incluant 1 vCPU, 2 Go de RAM, 20 Go de stockage et 20 To de trafic sortant pour 3,98 € par mois. Avec Hetzner, nous bénéficions d'une protection anti-DDoS, d'une disponibilité 24h/24 et 7j/7, d'un pare-feu, d'un système de sauvegardes, et bien plus encore.
 
 ## 2. Technique de déploiement
