@@ -34,7 +34,7 @@ Nos clients cible sont des joueurs cherchant à participer régulièrement ou oc
 
 ## Site du projet
 
-[Accès au site du projet] https://madbracket.xyz/
+[Accès au site du projet](https://madbracket.xyz/)
 
 
 ## Liens vers les outils
