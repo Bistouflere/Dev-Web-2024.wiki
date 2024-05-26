@@ -30,9 +30,8 @@ Donner la possibilité aux utilisateurs de créer et gérer un tournoi. Les équ
 **match de tournoi** : les joueurs d'un match peuvent déclarer le résultat de leur match et déclarer un vainqueur.
 
 ##### Maquette :
-<img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212053522166579271/creation_tournoi.png?ex=65f06fce&is=65ddface&hm=fd5c7148c61af05572bc8e4951993d54901b8ea484717c31a4242d6f9b5132da&" alt="Description visuelle du formulaire de création du tournoi" width="300">
-<img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212053522531487805/mes_tournoi.png?ex=65f06fce&is=65ddface&hm=cf7703b601ad0ff2d2fb2a6078fe471d6fd1fd3f53294343aae2e2e60d9eaf3c&" alt="Description visuelle de la page de gestion de mes tournois" width="300">
-<img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212053522900721775/mon_tournoi.png?ex=65f06fce&is=65ddface&hm=fa0ff615d3893a2750594a24bcf3c90ab8a3b2518d67c1271dffc43ca1da83dc&" alt="Description visuelle de la page de gestion d'un tournoi que je posséde" width="300">
+<img src="https://github.com/Bistouflere/Dev-Web-2024/blob/main/images/page-creation-tournoi.png?raw=true" alt="Description visuelle du formulaire de création du tournoi" width="300">
+<img src="https://github.com/Bistouflere/Dev-Web-2024/blob/main/images/page-gestion-tournois.png?raw=true" alt="Description visuelle de la page de gestion de mes tournois" width="300">
 
 ## Gestion de la création et administration des comptes
 
@@ -56,7 +55,7 @@ Dans l'environnement de la plateforme, les utilisateurs souhaitent pouvoir accé
 - **Barre de recherche** : Une barre de recherche en haut de la page permet aux utilisateurs de trouver un tournoi spécifique en saisissant des mots-clés.
 - **Filtres** : Des options de filtrage sont disponibles pour trier les tournois par jeu, date, région, etc.
 ##### Maquette :
-<img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212075030532595743/accueil_1.png?ex=65f083d6&is=65de0ed6&hm=41ea054f1c7e8477a036311d705a691408fa6ec0207114051499036be06029b7&" alt="Description visuelle de la page de recherche de tournois" width="300">
+<img src="https://github.com/Bistouflere/Dev-Web-2024/blob/main/images/page-tounois.png?raw=true" alt="Description visuelle de la page de recherche de tournois" width="300">
 
 #### Recherche d'équipes :
 
@@ -64,7 +63,7 @@ Dans l'environnement de la plateforme, les utilisateurs souhaitent pouvoir accé
 - **Barre de recherche** : Une barre de recherche dédiée aux équipes permet aux utilisateurs de rechercher une équipe par son nom ou d'autres critères.
 - **Filtres** : Des filtres sont disponibles pour affiner la recherche d'équipes en fonction de critères tels que le jeu, le niveau de compétition, etc.
 ##### Maquette :
-<img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212053052572311604/Page_Equipes.png?ex=65f06f5e&is=65ddfa5e&hm=0a628e36ff4864439548762347b61f6a18c951189e6256a3e9b6703601e5666e&" alt="Description visuelle de la page de recherche d'équipes" width="300">
+<img src="https://github.com/Bistouflere/Dev-Web-2024/blob/main/images/page-equipes.png?raw=true" alt="Description visuelle de la page de recherche d'équipes" width="300">
 
 #### Recherche de joueurs :
 
@@ -72,7 +71,7 @@ Dans l'environnement de la plateforme, les utilisateurs souhaitent pouvoir accé
 - **Barre de recherche** : Une barre de recherche spécifique aux joueurs permet aux utilisateurs de rechercher un joueur par son pseudonyme ou d'autres critères.
 - **Filtres** : Des options de filtrage sont disponibles pour affiner la recherche de joueurs en fonction de critères tels que le jeu, le niveau de compétence, etc.
 ##### Maquette :
-<img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212053564663398400/Page_Joueurs.png?ex=65f06fd8&is=65ddfad8&hm=d9e7745315ab29d9558b9bbd1dc80af1df845de8be39bffe622342be707980c3&" alt="Description visuelle de la page de recherche de joeurs" width="300">
+<img src="https://github.com/Bistouflere/Dev-Web-2024/blob/main/images/page-joueurs.png?raw=true" alt="Description visuelle de la page de recherche de joeurs" width="300">
 
 ## Administration et gestion des équipes
 
@@ -86,7 +85,7 @@ Dans le cadre d'un utilisateur, j'aimerais pouvoir créer et gérer mon équipe.
 
 #### Maquette :
 
-<img src="https://cdn.discordapp.com/attachments/1204437569266393139/1212039304130601011/Team_profile.png?ex=65f06290&is=65dded90&hm=21c4632afcb3191caa46330057c82be44d5027998529cc5f77b6896f360ddf64" alt="Description visuelle de la page de gestion d'une équipe" width="300">
+<img src="https://github.com/Bistouflere/Dev-Web-2024/blob/main/images/page-creation-equipe.png?raw=true" alt="Description visuelle de la page de gestion d'une équipe" width="300">
 
 ## Fonctionnalités Admin
 
