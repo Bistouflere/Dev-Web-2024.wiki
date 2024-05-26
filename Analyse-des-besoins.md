@@ -77,13 +77,13 @@ La page joueurs regroupe la liste des utilisateurs du site et permet a un utilis
 
 La page équipes regroupe la liste des équipes du site et permet à un utilisateur de les parcourir.
 
-## 2.4. Objectif / valeur ajoutée du projet pour le client 
-
 En plus de ces onglets principaux, un utilisateur devra pouvoir : 
 * créer son équipe
 * créer son tournoi
 * rejoindre une équipe
 * rejoindre un tournoi
+
+## 2.4. Objectif / valeur ajoutée du projet pour le client 
 
 Ce projet permet un de faciliter grandement l'organisation et l'administration des tournois pour le client, en plus de proposer une alternative plus moderne.
 
