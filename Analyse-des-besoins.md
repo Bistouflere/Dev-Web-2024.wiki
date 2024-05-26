@@ -1,4 +1,4 @@
-# Résumé coaching 2a
+* # Résumé coaching 2a
 
 ```diff
 + Dans le wiki, le contexte du projet est présenté : présentation du client, son domaine d'activité, son métier,…
@@ -18,13 +18,14 @@
  
 ## 1.1 Présentation du client 
 
-[notamment son domaine d'activité, son entreprise, etc... ]
 Notre client, Ruben Schmetz, est un joueur régulier de jeux vidéos, il participe compétitivement à des tournois en ligne pour l'équipe "La Hoop".
 Il organise aussi occasionnellement des tournois amicaux, c'est pourquoi notre projet lui a semblé être intéressant 
 
 ## 1.2 Contacts avec le client
 
 ### 1.2.1 Organisation des interactions avec le client
+
+Pour les réunions avec le client, nous avons laissé le membre Timothy Truong s'en occuper, en effet celui-ci à pu le voir à de multiples reprises pour entre autre disscuter sur le projet.
 
 ### 1.2.2 Compte-rendu de tous les contacts avec le client
  
@@ -59,21 +60,34 @@ Pour palier à cette méthode, le client demande ceci :
 Après discussion avec le client, il a été convenu de séparer le site en plusieurs onglets : 
 
 Acceuil ![Acceuil - img](https://cdn.discordapp.com/attachments/1204437569266393139/1244297957809848401/accueil.png?ex=66549a47&is=665348c7&hm=a72707385e6f653c243c3474ac8739acd10dd2e6b8377f6a311cb1143a8511ad&)
+La page d'acceuil regroupe différents tournois ouverts sur le site et permet à un utilisateur de parcourir la liste des tournois.
 
+Joueurs ![JoueurTab - img](https://cdn.discordapp.com/attachments/1204437569266393139/1244298639787163738/Page_Joueurs.png?ex=66549ae9&is=66534969&hm=3291e030f21da776d6f53e5497bada4249f86e4cfb2d3f674ae3794f9c5c3ea8&)
+La page joueurs regroupe la liste des utilisateurs du site et permet a un utilisateur de la parcourir.
 ## 2.4. Objectif / valeur ajoutée du projet pour le client 
+
+Équipes ![TeamTab - img](https://media.discordapp.net/attachments/1204437569266393139/1244299355968503890/Page_Equipes.png?ex=66549b94&is=66534a14&hm=1a95dc28296d5eeb36ab65b000de453d3be5409bba22f01ec13858312b4fa8b9&=&format=webp&quality=lossless&width=592&height=421)
+La page équipes regroupe la liste des équipes du site et permet à un utilisateur de les parcourir.
+
+En plus de ces onglets principaux, un utilisateur devra pouvoir : 
+* créer son équipe
+* créer son tournoi
+* rejoindre une équipe
+* rejoindre un tournoi
 
 Ce projet permet un de faciliter grandement l'organisation et l'administration des tournois pour le client, en plus de proposer une alternative plus moderne.
 
 ## 2.5. Contraintes 
 
 Le client étant peu familier avec la technologie, il n'a pas émis de contraintes particulières quand à l'utilisation des technologies qui composent le site.
+Sa seule demande était de rendre la création et le suivit d'un bracket plus simple.
 
 ## 2.6. Alternatives existantes
 
 Plusieurs sites offrant des fonctionnalitées similaires : 
-https://www.start.gg/
-https://challonge.com/fr
-https://www.toornament.com/fr/
+* https://www.start.gg/
+* https://challonge.com/fr
+* https://www.toornament.com/fr/
 
 Madbracket offre une interface simple et intuitive en plus d'être totalement gratuit, il permet à n'importe quel visiteur de s'inscrire et de commencer à former son équipe pour concourir dans le/les tournois de son choix, ou bien d'organiser lui même le tournoi de ses rêves.µ
 
