@@ -1,14 +1,3 @@
-# Résumé coaching 6.a
-```diff
-+ Le groupe a pu mettre en ligne l'application développée dans son état actuel.
-+ Le groupe peut expliquer ce qu'il a dû faire pour héberger et déployer, et justifier les choix. 
-
-+ Le groupe présente sur le wiki le choix qui a été posé pour héberger l'application web : fournisseur, configuration matérielle, prix, garantie, plateforme logicielle, …
-+ Le groupe présente sur le wiki la configuration du serveur utilisée et la justifie. 
-+ Les étudiants présentent sur le wiki la manière dont le code est déployé en production : moment, étapes, outils et protocoles utilisés, …  
-+ Le groupe explique dans le wiki l'automatisation (CI/CD) qui aurait été mis en place.
-```
-
 ## 1. Choix du serveur d'hébergement
 
 Nous avons choisi d'héberger notre backend et notre serveur web sur un seul et même VPS. Nous avons opté pour l'hébergeur allemand [Hetzner](https://www.hetzner.com/cloud/). Nous avons sélectionné une formule incluant 1 vCPU, 2 Go de RAM, 20 Go de stockage et 20 To de trafic sortant pour 3,98 € par mois. Avec [Hetzner](https://www.hetzner.com/cloud/), nous bénéficions d'une protection anti-DDoS, d'une disponibilité 24h/24 et 7j/7, d'un pare-feu, d'un système de sauvegardes, et bien plus encore.
