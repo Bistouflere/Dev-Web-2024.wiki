@@ -59,15 +59,16 @@ Pour palier à cette méthode, le client demande ceci :
 
 Après discussion avec le client, il a été convenu de séparer le site en plusieurs onglets : 
 
-Acceuil ![Acceuil - img](https://cdn.discordapp.com/attachments/1204437569266393139/1244297957809848401/accueil.png?ex=66549a47&is=665348c7&hm=a72707385e6f653c243c3474ac8739acd10dd2e6b8377f6a311cb1143a8511ad&)
+**Acceuil** ![Acceuil - img](https://cdn.discordapp.com/attachments/1204437569266393139/1244297957809848401/accueil.png?ex=66549a47&is=665348c7&hm=a72707385e6f653c243c3474ac8739acd10dd2e6b8377f6a311cb1143a8511ad&)
 La page d'acceuil regroupe différents tournois ouverts sur le site et permet à un utilisateur de parcourir la liste des tournois.
 
-Joueurs ![JoueurTab - img](https://cdn.discordapp.com/attachments/1204437569266393139/1244298639787163738/Page_Joueurs.png?ex=66549ae9&is=66534969&hm=3291e030f21da776d6f53e5497bada4249f86e4cfb2d3f674ae3794f9c5c3ea8&)
+**Joueurs** ![JoueurTab - img](https://cdn.discordapp.com/attachments/1204437569266393139/1244298639787163738/Page_Joueurs.png?ex=66549ae9&is=66534969&hm=3291e030f21da776d6f53e5497bada4249f86e4cfb2d3f674ae3794f9c5c3ea8&)
 La page joueurs regroupe la liste des utilisateurs du site et permet a un utilisateur de la parcourir.
-## 2.4. Objectif / valeur ajoutée du projet pour le client 
 
-Équipes ![TeamTab - img](https://media.discordapp.net/attachments/1204437569266393139/1244299355968503890/Page_Equipes.png?ex=66549b94&is=66534a14&hm=1a95dc28296d5eeb36ab65b000de453d3be5409bba22f01ec13858312b4fa8b9&=&format=webp&quality=lossless&width=592&height=421)
+**Équipes** ![TeamTab - img](https://media.discordapp.net/attachments/1204437569266393139/1244299355968503890/Page_Equipes.png?ex=66549b94&is=66534a14&hm=1a95dc28296d5eeb36ab65b000de453d3be5409bba22f01ec13858312b4fa8b9&=&format=webp&quality=lossless&width=592&height=421)
 La page équipes regroupe la liste des équipes du site et permet à un utilisateur de les parcourir.
+
+## 2.4. Objectif / valeur ajoutée du projet pour le client 
 
 En plus de ces onglets principaux, un utilisateur devra pouvoir : 
 * créer son équipe
