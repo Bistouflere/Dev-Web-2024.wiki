@@ -34,12 +34,12 @@ Nos clients cible sont des joueurs cherchant à participer régulièrement ou oc
 
 ## Site du projet
 
-[Accès au site du projet](https://url_to_fill)
+[Accès au site du projet] https://madbracket.xyz/
 
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches](https://url_to_fill)
+* [Gestionnaire de tâches]https://github.com/users/Bistouflere/projects/3/views/1
 * [Gestionnaire de temps](https://url_to_fill)
 * [Fichier de suivi](https://url_to_fill)
 * [Documentation de l'API](https://url_to_fill)
