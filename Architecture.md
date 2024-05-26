@@ -13,6 +13,7 @@
 ## 1.1 Organisation du code
 
 [Présentation La structure/hiérarchie des fichiers et dossiers du code source du backend]
+![Description visuelle arbre backend](https://github.com/Bistouflere/Dev-Web-2024/blob/main/images/arbre-backend.png?raw=true)
 
 ## 1.2 Diagramme de classes UML
 
@@ -36,7 +37,7 @@
 ## 3.1 Organisation du code
 
 [Présentation de la structure/hiérarchie des fichiers et dossiers du code source du frontend]
-
+![Description visuelle arbre frontend](https://github.com/Bistouflere/Dev-Web-2024/blob/main/images/arbre-frontend.png?raw=true)
 ## 3.2 Apparence
 
 [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
