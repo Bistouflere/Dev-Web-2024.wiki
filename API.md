@@ -16,13 +16,5 @@
 ## 1. Choix de conception pour l'API
 
 ## 2. Documentation de l'API
-
-http:://localhost:3000/api/webhooks
-Ceci est une méthode post pour avoir la confirmation de la validité du login d'une personne lorsqu'elle veut se connecter.
-http://localhost:3000/api/tournaments
-Ceci est une méthode get ou on peut lui placer des paramètre(query & page / id). Le query fait office de barre de recherche et nous permet de trouver les tournois correspondant à ce qui est écrit dedans. Alors que l'id permet de ne chercher qu'un seul tournoi.
-http://localhost:3000/api/users/
-Utilise une méthode get et permet d'avoir la liste des différents users de la base de donnée. 
-http://localhost:3000/api/users/count
-renvoie un nombre pour pouvoir avoir une pagination de la page. Il utilise une méthode get pour faire cela.
+(https://madbracket.xyz/api/docs/)
 ## 3. Outils utilisés pour développer et tester l'API 
