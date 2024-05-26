@@ -41,4 +41,14 @@
 ## 3.2 Apparence
 
 [Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
+Page d'acceuil : 
+Le site est disponible en light et dark mode :
+<img src="https://github.com/Bistouflere/Dev-Web-2024/blob/main/images/hosted-acceuil-dark.png?raw=true" alt="Description visuelle de la page d'acceuil en dark mode" widht="50"/>
+<img src="https://github.com/Bistouflere/Dev-Web-2024/blob/main/images/hosted-acceuil-light.png?raw=true" alt="Description visuelle de la page d'acceuil en light mode" widht="50"/>
+
+Page de profil d'un utilisateur : 
+<img src="https://github.com/Bistouflere/Dev-Web-2024/blob/main/images/hosted-joueur-info-dark.png?raw=true" alt="Description visuelle de la page de profil d'un utilisateur" widht="50"/>
+
+Onglet Joueurs : 
+<img src="https://github.com/Bistouflere/Dev-Web-2024/blob/main/images/hosted-joueurs-light.png?raw=true" alt="Description visuelle de l'onglet listant les utilisateurs" widht="50"/>
 
