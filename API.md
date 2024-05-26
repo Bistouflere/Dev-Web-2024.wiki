@@ -16,5 +16,5 @@
 ## 1. Choix de conception pour l'API
 
 ## 2. Documentation de l'API
-(https://madbracket.xyz/api/docs/)
+[Documentation de l'API](https://madbracket.xyz/api/docs/)
 ## 3. Outils utilisés pour développer et tester l'API 
