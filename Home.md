@@ -39,10 +39,10 @@ Nos clients cible sont des joueurs cherchant à participer régulièrement ou oc
 
 ## Liens vers les outils
 
-* [Gestionnaire de tâches]https://github.com/users/Bistouflere/projects/3/views/1
+* [Gestionnaire de tâches](https://github.com/users/Bistouflere/projects/3/views/1)
 * [Gestionnaire de temps](https://url_to_fill)
 * [Fichier de suivi](https://url_to_fill)
-* [Documentation de l'API]https://madbracket.xyz/api/docs/
+* [Documentation de l'API](https://madbracket.xyz/api/docs/)
 * [Vidéo de présentation du projet final](https://url_to_fill)
 * ...
 
