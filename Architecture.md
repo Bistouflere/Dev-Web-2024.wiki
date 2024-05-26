@@ -40,7 +40,6 @@
 ![Description visuelle arbre frontend](https://github.com/Bistouflere/Dev-Web-2024/blob/main/images/arbre-frontend.png?raw=true)
 ## 3.2 Apparence
 
-[Quelques screenshots pour montrer le résultat + discussion sur l'évolution depuis les premières maquettes]
 Page d'acceuil : 
 Le site est disponible en light et dark mode :
 <img src="https://github.com/Bistouflere/Dev-Web-2024/blob/main/images/hosted-acceuil-dark.png?raw=true" alt="Description visuelle de la page d'acceuil en dark mode" widht="50"/>
