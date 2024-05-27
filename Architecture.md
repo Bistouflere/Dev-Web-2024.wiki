@@ -17,15 +17,14 @@
 
 ## 1.2 Diagramme de classes UML
 
-[Diagramme de classes] 
-[Explication textuelle du diagramme de classes]
+/
 
 
 # 2. Schémas, diagrammes et infos
 
 ## 2.1 Diagrammes liés à la base de données
 
-[Schémas EA / Relationnel de la DB]
+![Descripition visuelle schémat DB](https://github.com/Bistouflere/Dev-Web-2024/blob/main/images/tournamentUML%20(1).drawio.png?raw=true)
 [Texte expliquant les diagrammes et justifiant les choix de conception]
 
 ## 2.2 Résumé du fonctionnement général de l'application (idéalement avec un schéma)
